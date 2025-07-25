@@ -1,7 +1,7 @@
 {
   "name": "dashboard-boilerplate",
   "private": false,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "type": "commonjs",
   "bin": {
     "dashboard-boilerplate": "./index.cjs"
