@@ -4,7 +4,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 const degit = require('degit');
 
-const targetDir = 'my-dashboard'; // or take as process.argv[2] later
+const targetDir = 'my-dashboard'; //This will create a folder named my-dashboard in the current directory
 const repo = 'https://github.com/ivie-gif/dashboard-boilerplate.git'; // Replace with your GitHub repo
 
 (async () => {
@@ -29,3 +29,5 @@ const repo = 'https://github.com/ivie-gif/dashboard-boilerplate.git'; // Replace
     process.exit(1);
   }
 })();
+
+

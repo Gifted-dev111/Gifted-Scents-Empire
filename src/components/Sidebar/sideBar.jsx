@@ -1,3 +1,4 @@
+import React from 'react'
 import { NavLink } from "react-router-dom";
 import { FiHome, FiSettings, FiFileText, FiLogOut } from "react-icons/fi";
 

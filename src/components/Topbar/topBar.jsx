@@ -1,3 +1,4 @@
+import React from 'react'
 import { Bell, Search, User } from "lucide-react";
 
 const Topbar = () => {

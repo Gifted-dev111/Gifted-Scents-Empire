@@ -1,3 +1,4 @@
+import React from 'react'
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Dashboard from "./pages/Dashboard/dashboard"; //import the component as it appears o your file structure
 import Settings from "./pages/SystemSettings/systemSettings"; //import the component as it appears o your file structure
