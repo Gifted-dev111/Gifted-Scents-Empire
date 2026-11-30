@@ -188,12 +188,13 @@ const Dashboard = () => {
             aria-label="Search Order ID"
             className="h-[40px] w-[280px] rounded-[10px] border border-[#E5E7EB] bg-[#FFFFFF] px-[14px] text-[12px] text-[#1A1F2C] outline-none placeholder:text-[#9CA3AF] focus:border-[#D4AF37] max-[640px]:w-full"
           />
-        {/* <button 
-            type="button"
-            className="h-[40px] shrink-0 rounded-[10px] bg-[#D4AF37] px-[18px] text-[12px] font-[700] text-[#1A1F2C] transition hover:bg-[#C59B27]"
-          >
-            + New Order
-          </button> */}
+        <button
+          type="button"
+          onClick={() => navigate("/order/new")}
+          className="h-[40px] shrink-0 rounded-[10px] bg-[#D4AF37] px-[18px] text-[12px] font-[700] text-[#1A1F2C] transition hover:bg-[#C59B27]"
+        >
+          + New Order
+        </button>
         </div>
       </div>
 

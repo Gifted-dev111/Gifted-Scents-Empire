@@ -60,7 +60,9 @@ const formatNaira = (value) => `₦${Math.abs(value).toLocaleString("en-NG")}`;
 const WalletModal = ({ mode, balance, onClose, onSubmit }) => {
   const [amount, setAmount] = useState("");
   const [method, setMethod] = useState(
-    mode === "withdraw" ? bankAccounts[0].bank : "Bank Transfer"
+    mode === "withdraw"
+      ? `${bankAccounts[0].bank} ${bankAccounts[0].masked}`
+      : "Bank Transfer"
   );
   const [error, setError] = useState("");
 
@@ -184,6 +186,7 @@ const WalletModal = ({ mode, balance, onClose, onSubmit }) => {
                   projectedBalance < 0 ? "text-[#DC2626]" : "text-[#1A1F2C]"
                 }`}
               >
+                {projectedBalance < 0 ? "−" : ""}
                 {formatNaira(projectedBalance)}
               </span>
             </div>
@@ -303,7 +306,7 @@ const Wallet = () => {
               {formatNaira(balance)}
             </p>
             <p className="mt-[8px] text-[11px] text-[#9CA3AF]">
-              Spendable now — ready for withdrawal or supplier restocks.
+              Ready for withdrawal or supplier restocks.
             </p>
           </div>
           <div className="mt-[20px] flex flex-wrap gap-[10px]">
@@ -327,13 +330,13 @@ const Wallet = () => {
         <div className="flex flex-col justify-between rounded-[14px] border border-[#E5E7EB] bg-[#FFFFFF] p-[24px] shadow-[0_8px_24px_rgba(26,31,44,0.06)]">
           <div>
             <p className="text-[10px] font-[700] uppercase tracking-[0.06em] text-[#9CA3AF]">
-              Total Revenue vs. Refunds
+              Refunds
             </p>
             <div className="mt-[12px] flex flex-col gap-[8px]">
               <div className="flex items-center justify-between">
                 <span className="flex items-center gap-[6px] text-[11px] text-[#6B7280]">
                   <FiArrowDownLeft size={13} className="text-[#059669]" />
-                  Gross inflow
+                  Gross 
                 </span>
                 <span className="text-[15px] font-[700] text-[#059669]">
                   +{formatNaira(GROSS_REVENUE)}
@@ -351,7 +354,7 @@ const Wallet = () => {
             </div>
           </div>
           <div className="mt-[16px] flex items-center justify-between border-t border-[#E5E7EB] pt-[12px] text-[11px]">
-            <span className="font-[600] text-[#6B7280]">Net inflow</span>
+            <span className="font-[600] text-[#6B7280]">Net</span>
             <span className="text-[14px] font-[700] text-[#1A1F2C]">
               {formatNaira(GROSS_REVENUE - TOTAL_REFUNDS)}
             </span>

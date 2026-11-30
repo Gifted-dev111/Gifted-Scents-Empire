@@ -1,6 +1,6 @@
 import React from 'react'
 import { NavLink } from "react-router-dom";
-import { FiHome, FiSettings, FiFileText, FiLogOut } from "react-icons/fi";
+import { FiHome, FiSettings, FiFileText, FiPlus, FiLogOut } from "react-icons/fi";
 
 const linkClass = ({ isActive }) =>
   `flex items-center gap-[12px] rounded-[8px] p-[8px] transition hover:bg-[rgba(212,175,55,0.1)] ${
@@ -10,7 +10,8 @@ const linkClass = ({ isActive }) =>
 const Sidebar = () => {
   const navItems = [
     { name: "Dashboard", icon: <FiHome />, path: "/" },
-    { name: "Order", icon: <FiSettings />, path: "/settings" },
+    { name: "Orders", icon: <FiSettings />, path: "/settings" },
+    { name: "New Order", icon: <FiPlus />, path: "/order/new" },
     { name: "Wallet", icon: <FiFileText />, path: "/wallet" },
   ];
 
